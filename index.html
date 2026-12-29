@@ -1,1 +1,135 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAINWISE360 | Smart Rainwater Management</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ font-family:Arial,sans-serif;
+ background:#101010;color:white;
+ line-height:1.6
+}
+header{
+ padding:20px 7%;display:flex;
+ justify-content:space-between;align-items:center;
+ background:#151515;position:sticky;top:0;z-index:10;
+ border-bottom:1px solid #333
+}
+.logo{font-size:23px;font-weight:900;color:#f4c430}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:13px}
+nav a:hover{color:#f4c430}
+.hero{
+ min-height:520px;padding:100px 8%;
+ display:flex;align-items:center;
+ background:linear-gradient(100deg,#111 35%,#251b0b);
+}
+.hero h1{font-size:clamp(42px,8vw,76px);line-height:1.05}
+.hero h1 span{color:#f4c430}
+.hero p{color:#ccc;margin:22px 0;max-width:500px}
+.btn{
+ display:inline-block;padding:13px 24px;
+ background:#f4c430;color:#111;
+ border-radius:5px;text-decoration:none;font-weight:bold
+}
+section{padding:75px 8%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:32px;color:#f4c430}
+.heading p{color:#aaa}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{background:#1d1d1d;padding:27px;border:1px solid #333;border-radius:12px}
+.card h3{color:#f4c430;margin-bottom:12px}
+.card p{color:#bbb;font-size:14px}
+.about{text-align:center;background:#181818}
+.about p{max-width:750px;margin:auto;color:#ccc}
+form{max-width:550px;margin:auto}
+input,textarea,select{
+ width:100%;padding:14px;margin:9px 0;
+ background:#202020;color:white;border:1px solid #555;border-radius:5px
+}
+button{padding:14px 22px;background:#f4c430;border:0;border-radius:5px;font-weight:bold}
+footer{text-align:center;padding:30px;background:#080808;color:#aaa}
+@media(max-width:600px){
+ header{padding:15px 5%;flex-wrap:wrap;gap:12px}
+ nav{width:100%;display:flex;justify-content:space-between}
+ nav a{margin:0;font-size:12px}
+ .hero{padding:75px 7%;min-height:430px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">RAINWISE360.</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#innovation">Innovation</a>
+  <a href="#feedback">Feedback</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <div>
+  <p style="color:#f4c430;font-weight:bold">SMART WATER • SUSTAINABLE FUTURE</p>
+  <h1>EVERY DROP<br>HAS A <span>PURPOSE.</span></h1>
+  <p>Discover RAINWISE360, an innovation project focused on making rainwater a valuable resource for a sustainable future.</p>
+  <a href="#about" class="btn">Discover Our Project →</a>
+ </div>
+</div>
+
+<section class="about" id="about">
+ <div class="heading">
+  <h2>ABOUT RAINWISE360</h2>
+  <p>Innovation for a better tomorrow.</p>
+ </div>
+ <p>RAINWISE360 is an innovation project that explores the potential of rainwater harvesting and responsible water management. Our mission is to encourage water conservation through innovative solutions.</p>
+</section>
+
+<section id="innovation">
+ <div class="heading">
+  <h2>OUR INNOVATION</h2>
+  <p>Discover the key elements of our project.</p>
+ </div>
+ <div class="cards">
+  <div class="card"><h3>01. Collection</h3><p>Collecting rainwater as an alternative water resource.</p></div>
+  <div class="card"><h3>02. Filtration</h3><p>Exploring filtration methods to improve collected water quality.</p></div>
+  <div class="card"><h3>03. Storage</h3><p>Storing collected rainwater for suitable non-drinking applications.</p></div>
+ </div>
+</section>
+
+<section class="about">
+ <div class="heading">
+  <h2>OUR MISSION</h2>
+ </div>
+ <p>To promote awareness of water conservation and inspire communities to explore sustainable rainwater management.</p>
+</section>
+
+<section id="feedback">
+ <div class="heading">
+  <h2>YOUR FEEDBACK</h2>
+  <p>Share your thoughts about RAINWISE360.</p>
+ </div>
+ <form action="https://formsubmit.co/YOUR_EMAIL_HERE" method="POST">
+  <input type="hidden" name="_subject" value="RAINWISE360 Website Feedback">
+  <input type="text" name="name" placeholder="Your name" required>
+  <input type="email" name="email" placeholder="Your email">
+  <select name="rating" required>
+   <option value="">Rate our innovation</option>
+   <option>Excellent</option>
+   <option>Good</option>
+   <option>Average</option>
+  </select>
+  <textarea name="message" rows="5" placeholder="Write your feedback..." required></textarea>
+  <button type="submit">SUBMIT FEEDBACK</button>
+ </form>
+</section>
+
+<footer>
+ <p>© 2026 RAINWISE360 | Innovation for a Sustainable Future</p>
+</footer>
+</body>
+</html>
+
